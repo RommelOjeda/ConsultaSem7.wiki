@@ -50,7 +50,7 @@ Esto nos permite crear sistemas que aprovechan múltiples computadoras y nos ayu
 
 * El comportamiento del programa resultante es muy difícil de entender debido a cambios de contexto implícitos, adquisición / liberación intercalada de bloqueos que pueden conducir a un punto muerto 
 
-
+* El modelo de actor opera con el paso de mensajes. Los actores pueden enviarse mensajes de forma asincrónica entre sí. Lo que lo distingue de lo que normalmente consideramos el modelo de enhebrado es que no existe un estado compartido.
 
 
 
