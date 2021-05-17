@@ -48,7 +48,7 @@ Esto nos permite crear sistemas que aprovechan múltiples computadoras y nos ayu
 
 * Los actores simplemente desacoplan los sistemas definiendo sus interacciones en los mensajes.
 
-* El comportamiento del programa resultante es muy difícil de entender debido a cambios de contexto implícitos, adquisición / liberación intercalada de bloqueos que pueden conducir a un punto muerto 
+* El modelo de actor tampoco le impide tener disputa por recursos entre diferentes procesos, como colas de mensajes, por ejemplo. El modelo solo está "sin bloqueo" por encima de un cierto nivel. En un nivel inferior, para coordinar las colas de mensajes, aún se requiere el bloqueo.
 
 * El modelo de actor opera con el paso de mensajes. Los actores pueden enviarse mensajes de forma asincrónica entre sí. Lo que lo distingue de lo que normalmente consideramos el modelo de enhebrado es que no existe un estado compartido.
 
