@@ -3,8 +3,6 @@
 ## Thread Model: 
 Un Thread es un proceso ligero o subproceso es una secuencia de tareas encadenadas muy pequeña que puede ser ejecutada por un sistema operativo, los hilos de ejecución que comparten los mismos recursos, sumados a estos recursos, son en conjunto conocidos como un proceso. El hecho de que los hilos de ejecución de un mismo proceso compartan los recursos hace que cualquiera de estos hilos pueda modificar estos recursos. Cuando un hilo modifica un dato en la memoria, los otros hilos acceden a ese dato modificado inmediatamente.
 
-#### -Funcionalidades de los Thread:
-Los hilos poseen un estado de ejecución y pueden sincronizarse entre ellos para evitar problemas de compartición de recursos. Generalmente, cada hilo tiene una tarea específica y determinada, como forma de aumentar la eficiencia del uso del procesado
 #### -Cambio de estado de un Thread:
 * ***Creación:*** Cuando se crea un proceso se crea un hilo para ese proceso. Luego, este hilo puede crear otros hilos dentro del mismo proceso, proporcionando un puntero de instrucción y los argumentos del nuevo hilo.
 
@@ -28,11 +26,10 @@ Un modelo de actor en actor es una unidad fundamental de cálculo, puede realiza
 
 #### -Tolerancia a fallos:
 
-Cada código se ejecuta dentro de un process (actores). Esto process está completamente aislado, lo que significa que su estado no influirá en ningún otro process. Tenemos un supervisor, que es básicamente otro process, Que será notificado cuando el supervisado se process caiga y luego podrá hacer algo al respecto. Esto hace posible crear sistemas que se "autocuran", lo que significa que si un actor llega a un estado excepcional y se bloquea, un supervisor puede hacer algo al respecto para tratar de volver a ponerlo en un estado consistente.
+Cada código se ejecuta dentro de un process (actores). Esto process está completamente aislado, lo que significa que su estado no influirá en ningún otro process. Tenemos un supervisor, que es básicamente otro process, Que será notificado cuando el supervisado se process caiga y luego podrá hacer algo al respecto. 
 
 #### -Distribución:
 Si un actor es solo esta unidad de código con un buzón de correo y un estado interno, y solo responde a los mensajes, ¿a quién le importa en qué máquina se está ejecutando realmente? Mientras podamos hacer llegar el mensaje, estaremos bien.
-Esto nos permite crear sistemas que aprovechan múltiples computadoras y nos ayuda a recuperarnos si una de ellas falla.
 
 ## Diferencias entre Thread Model vs Actor Model:
 
