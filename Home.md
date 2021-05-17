@@ -49,3 +49,18 @@ Esto nos permite crear sistemas que aprovechan múltiples computadoras y nos ayu
 * Los actores simplemente desacoplan los sistemas definiendo sus interacciones en los mensajes.
 
 * El comportamiento del programa resultante es muy difícil de entender debido a cambios de contexto implícitos, adquisición / liberación intercalada de bloqueos que pueden conducir a un punto muerto 
+
+
+
+
+
+
+
+## Bibliografía:  
+* Concurrent Programming with Actors [Ambient-Oriented Programming]. (s. f.). Ambient-Oriented Programming. Recuperado 16 de mayo de 2021, de https://soft.vub.ac.be/amop/at/tutorial/actors
+
+* Hilo (informática). (s. f.). Wikipedia, la enciclopedia libre. Recuperado 16 de mayo de 2021, de https://es.wikipedia.org/wiki/Hilo_(inform%C3%A1tica)
+
+* The actor model in 10 minutes. (s. f.). B.Storti. Recuperado 16 de mayo de 2021, de https://www.brianstorti.com/the-actor-model/
+
+* Thread Models in Operating System. (s. f.). GeeksforGeeks. https://www.geeksforgeeks.org/thread-models-in-operating-system/
