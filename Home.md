@@ -6,13 +6,13 @@ Un Thread es un proceso ligero o subproceso es una secuencia de tareas encadenad
 #### -Funcionalidades de los Thread:
 Los hilos poseen un estado de ejecución y pueden sincronizarse entre ellos para evitar problemas de compartición de recursos. Generalmente, cada hilo tiene una tarea específica y determinada, como forma de aumentar la eficiencia del uso del procesado
 #### -Cambio de estado de un Thread:
-***Creación:*** Cuando se crea un proceso se crea un hilo para ese proceso. Luego, este hilo puede crear otros hilos dentro del mismo proceso, proporcionando un puntero de instrucción y los argumentos del nuevo hilo.
+* ***Creación:*** Cuando se crea un proceso se crea un hilo para ese proceso. Luego, este hilo puede crear otros hilos dentro del mismo proceso, proporcionando un puntero de instrucción y los argumentos del nuevo hilo.
 
-***Bloqueo:*** Cuando un hilo necesita esperar por un suceso, se bloquea. Ahora el procesador podrá pasar a ejecutar otro hilo que esté al principio de los Listos mientras el anterior permanece bloqueado.
+* ***Bloqueo:*** Cuando un hilo necesita esperar por un suceso, se bloquea. Ahora el procesador podrá pasar a ejecutar otro hilo que esté al principio de los Listos mientras el anterior permanece bloqueado.
 
-***Desbloqueo:*** Cuando el suceso por el que el hilo se bloqueó se produce, el mismo pasa a la final de los Listos.
+* ***Desbloqueo:*** Cuando el suceso por el que el hilo se bloqueó se produce, el mismo pasa a la final de los Listos.
 
-***Terminación:*** Cuando un hilo finaliza se liberan tanto su contexto como sus columnas.
+* ***Terminación:*** Cuando un hilo finaliza se liberan tanto su contexto como sus columnas.
 
 
 ## Actor Model:
@@ -20,11 +20,11 @@ El modelo de actor es un modelo conceptual para hacer frente a la computación c
 
 Un modelo de actor en actor es una unidad fundamental de cálculo, puede realizar las siguientes acciones.
 
-***Crear otro actor***
+* ***Crear otro actor***
 
-***Enviar un mensaje***
+* ***Enviar un mensaje***
 
-***Designar cómo manejar el siguiente mensaje***
+* ***Designar cómo manejar el siguiente mensaje***
 
 #### -Tolerancia a fallos:
 
@@ -35,3 +35,9 @@ Si un actor es solo esta unidad de código con un buzón de correo y un estado i
 Esto nos permite crear sistemas que aprovechan múltiples computadoras y nos ayuda a recuperarnos si una de ellas falla.
 
 ## Diferencias entre Thread Model vs Actor Model:
+
+**En primer lugar, ambos modelos se basan en la transmisión de mensajes: un remitente envía un mensaje y un receptor lo recibe. En ambos modelos, el receptor es síncrono: cuando está listo para escuchar mensajes, se bloquea hasta que recibe un mensaje**
+
+* Un actor es una entidad encapsulada autónoma que se comunica con otras entidades encapsuladas autónomas simplemente mediante el envío de mensajes, en cambio los threads, no son más que un puntero de instrucción y una pila de llamadas
+
+* Un hilo es una "secuencia de actividad", independiente de objetos específicos. Puede ejecutar código que pertenece a objetos arbitrarios.Mientras que un actor trata sobre un objeto específico que "posee" su propia "secuencia de actividad"
