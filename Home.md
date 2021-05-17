@@ -41,3 +41,11 @@ Esto nos permite crear sistemas que aprovechan múltiples computadoras y nos ayu
 * Un actor es una entidad encapsulada autónoma que se comunica con otras entidades encapsuladas autónomas simplemente mediante el envío de mensajes, en cambio los threads, no son más que un puntero de instrucción y una pila de llamadas
 
 * Un hilo es una "secuencia de actividad", independiente de objetos específicos. Puede ejecutar código que pertenece a objetos arbitrarios.Mientras que un actor trata sobre un objeto específico que "posee" su propia "secuencia de actividad"
+
+* Un actor es solo un cierre abstracto de computación y estado. Puede que se ejecute en un hilo diferente al de otro actor, pero no es necesario. Mientras que los subprocesos de Java están garantizados para ejecutarse en otro subproceso.
+
+* Un actor es un contenedor para el estado , el comportamiento , un buzón , los actores infantiles y una estrategia del supervisor . Todo esto está encapsulado detrás de una referencia de actor 
+
+* Los actores simplemente desacoplan los sistemas definiendo sus interacciones en los mensajes.
+
+* El comportamiento del programa resultante es muy difícil de entender debido a cambios de contexto implícitos, adquisición / liberación intercalada de bloqueos que pueden conducir a un punto muerto 
