@@ -36,24 +36,17 @@ Esto nos permite crear sistemas que aprovechan múltiples computadoras y nos ayu
 
 ## Diferencias entre Thread Model vs Actor Model:
 
-**En primer lugar, ambos modelos se basan en la transmisión de mensajes: un remitente envía un mensaje y un receptor lo recibe. En ambos modelos, el receptor es síncrono: cuando está listo para escuchar mensajes, se bloquea hasta que recibe un mensaje**
+* Los threads comparten una memoria, por lo cual cuando hay un proceso de varios hilos todos comparten una misma memoria y si uno falla todo el proceso falla. En cambio, los actores tienen una memoria propia, por lo cual permite continuar con su ejecución así se halla encontrado algún error.
 
-* Un actor es una entidad encapsulada autónoma que se comunica con otras entidades encapsuladas autónomas simplemente mediante el envío de mensajes, en cambio los threads, no son más que un puntero de instrucción y una pila de llamadas
+* Un thread es una "secuencia de actividad", independiente de objetos específicos. Puede ejecutar código que pertenece a objetos arbitrarios. Mientras que un actor trata sobre un objeto específico que "posee" su propia "secuencia de actividad"
 
-* Un hilo es una "secuencia de actividad", independiente de objetos específicos. Puede ejecutar código que pertenece a objetos arbitrarios.Mientras que un actor trata sobre un objeto específico que "posee" su propia "secuencia de actividad"
-
-* Un actor es solo un cierre abstracto de computación y estado. Puede que se ejecute en un hilo diferente al de otro actor, pero no es necesario. Mientras que los subprocesos de Java están garantizados para ejecutarse en otro subproceso.
+* Los actores poseen una cola de mensajes en estado compartido que ayuda a evitar problemas de deadlocks. Los actores utilizan menos recursos que los threads.
 
 * Un actor es un contenedor para el estado , el comportamiento , un buzón , los actores infantiles y una estrategia del supervisor . Todo esto está encapsulado detrás de una referencia de actor 
 
 * Los actores simplemente desacoplan los sistemas definiendo sus interacciones en los mensajes.
 
-* El modelo de actor tampoco le impide tener disputa por recursos entre diferentes procesos, como colas de mensajes, por ejemplo. El modelo solo está "sin bloqueo" por encima de un cierto nivel. En un nivel inferior, para coordinar las colas de mensajes, aún se requiere el bloqueo.
-
 * El modelo de actor opera con el paso de mensajes. Los actores pueden enviarse mensajes de forma asincrónica entre sí. Lo que lo distingue de lo que normalmente consideramos el modelo de enhebrado es que no existe un estado compartido.
-
-
-
 
 
 ## Bibliografía:  
