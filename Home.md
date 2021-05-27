@@ -1,7 +1,7 @@
 # Thread Model vs Actor Model
 
 ## Thread Model: 
-Un Thread es un proceso ligero o subproceso de una secuencia de tareas encadenadas muy pequeñas que puede ser ejecutada por un sistema operativo, los hilos de ejecución que comparten los mismos recursos, sumados a estos recursos, son en conjunto conocidos como un proceso. El hecho de que los hilos de ejecución de un mismo proceso compartan los recursos hace que cualquiera de estos hilos pueda modificar estos recursos. Cuando un hilo modifica un dato en la memoria, los otros hilos acceden a ese dato modificado inmediatamente.
+Un Thread es un proceso ligero o subproceso de una secuencia de tareas encadenadas muy pequeñas, que puede ser ejecutada por un sistema operativo, los hilos de ejecución que comparten los mismos recursos, sumados a estos recursos, son en conjunto conocidos como un proceso. El hecho de que los hilos de ejecución de un mismo proceso compartan los recursos hace que cualquiera de estos hilos pueda modificar estos recursos. Cuando un hilo modifica un dato en la memoria, los otros hilos acceden a ese dato modificado inmediatamente.
 
 #### -Cambio de estado de un Thread:
 * ***Creación:*** Cuando se crea un proceso se crea un hilo para ese proceso. Luego, este hilo puede crear otros hilos dentro del mismo proceso, proporcionando un puntero de instrucción y los argumentos del nuevo hilo.
@@ -16,7 +16,7 @@ Un Thread es un proceso ligero o subproceso de una secuencia de tareas encadenad
 ## Actor Model:
 El modelo de actor es un modelo conceptual para hacer frente a la computación concurrente. Define algunas reglas generales sobre cómo los componentes del sistema deben comportarse e interactuar entre sí. El idioma más famoso que utiliza este modelo es probablemente Erlang.
 
-Un modelo de actor en actor es una unidad fundamental de cálculo, puede realizar las siguientes acciones.
+Un modelo de actor es una unidad fundamental de cálculo, puede realizar las siguientes acciones.
 
 * ***Crear otro actor***
 
@@ -29,7 +29,7 @@ Un modelo de actor en actor es una unidad fundamental de cálculo, puede realiza
 Cada código se ejecuta dentro de un process (actores). Esto process está completamente aislado, lo que significa que su estado no influirá en ningún otro process. Tenemos un supervisor, que es básicamente otro process, Que será notificado cuando el supervisado se process caiga y luego podrá hacer algo al respecto. 
 
 #### -Distribución:
-Si un actor es solo esta unidad de código con un buzón de correo y un estado interno, y solo responde a los mensajes, ¿a quién le importa en qué máquina se está ejecutando realmente? Mientras podamos hacer llegar el mensaje, estaremos bien.
+Si un actor es solo esta unidad de código con un buzón de correo y un estado interno, y solo responde a los mensajes, mientras podamos hacer llegar el mensaje, estaremos bien.
 
 ## Diferencias entre Thread Model vs Actor Model:
 
@@ -39,7 +39,7 @@ Si un actor es solo esta unidad de código con un buzón de correo y un estado i
 
 * Los actores poseen una cola de mensajes en estado compartido que ayuda a evitar problemas de deadlocks. Los actores utilizan menos recursos que los threads.
 
-* Un actor es un contenedor para el estado , el comportamiento , un buzón , los actores infantiles y una estrategia del supervisor . Todo esto está encapsulado detrás de una referencia de actor 
+* Un actor es un contenedor para el estado , el comportamiento , un buzón , los actores infantiles y una estrategia del supervisor .Todo esto está encapsulado detrás de una referencia de actor 
 
 * Los actores simplemente desacoplan los sistemas definiendo sus interacciones en los mensajes.
 
